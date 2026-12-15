@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jorge Barragán — Senior Full Stack Developer</title>
+<meta name="description" content="Senior Full Stack Developer and technical lead. Java, Spring Boot, Vue, TypeScript, microservices and Google Cloud. Open to remote roles.">
+<meta property="og:title" content="Jorge Barragán — Senior Full Stack Developer">
+<meta property="og:description" content="Java · Spring Boot · Vue · TypeScript · Microservices · Google Cloud · Application Security. Open to remote roles.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://jorgebarragan020.github.io/portfolio/">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%230f172a'/><text x='32' y='42' font-size='28' font-family='Arial' font-weight='700' text-anchor='middle' fill='%2338bdf8'>JB</text></svg>">
+<style>
+  :root{
+    --bg:#0b1120;--bg2:#0f172a;--card:#111a2e;--line:#1e2a44;--text:#e2e8f0;--muted:#94a3b8;
+    --accent:#38bdf8;--accent2:#a78bfa;--ok:#34d399;--radius:16px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--text);line-height:1.6;-webkit-font-smoothing:antialiased}
+  a{color:var(--accent);text-decoration:none}
+  a:hover{text-decoration:underline}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+  nav{position:sticky;top:0;z-index:10;background:rgba(11,17,32,.85);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+  nav .wrap{display:flex;align-items:center;justify-content:space-between;height:60px}
+  .logo{font-weight:800;letter-spacing:.5px;color:var(--text)}
+  .logo span{color:var(--accent)}
+  nav ul{display:flex;gap:22px;list-style:none;font-size:14px}
+  nav ul a{color:var(--muted)}
+  nav ul a:hover{color:var(--text);text-decoration:none}
+  @media(max-width:700px){nav ul{display:none}}
+
+  header.hero{padding:96px 0 72px;background:radial-gradient(900px 400px at 15% 0%,rgba(56,189,248,.15),transparent 60%),radial-gradient(700px 400px at 90% 20%,rgba(167,139,250,.13),transparent 60%)}
+  .badge{display:inline-flex;align-items:center;gap:8px;font-size:13px;color:var(--ok);border:1px solid rgba(52,211,153,.35);background:rgba(52,211,153,.08);padding:6px 12px;border-radius:999px}
+  .badge i{width:8px;height:8px;border-radius:50%;background:var(--ok);box-shadow:0 0 0 4px rgba(52,211,153,.2)}
+  h1{font-size:clamp(36px,6vw,60px);line-height:1.08;margin:22px 0 14px;letter-spacing:-1px}
+  h1 .grad{background:linear-gradient(90deg,var(--accent),var(--accent2));-webkit-background-clip:text;background-clip:text;color:transparent}
+  .lead{font-size:clamp(17px,2.2vw,20px);color:var(--muted);max-width:720px}
+  .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+  .btn{display:inline-flex;align-items:center;gap:8px;padding:12px 20px;border-radius:12px;font-weight:600;font-size:15px;border:1px solid var(--line);color:var(--text);background:var(--card)}
+  .btn:hover{text-decoration:none;border-color:var(--accent)}
+  .btn.primary{background:linear-gradient(90deg,#0ea5e9,#8b5cf6);border:0;color:#fff}
+  .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:56px}
+  .stat{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:20px}
+  .stat b{display:block;font-size:30px;color:var(--text)}
+  .stat span{font-size:13px;color:var(--muted)}
+  @media(max-width:760px){.stats{grid-template-columns:repeat(2,1fr)}}
+
+  section{padding:80px 0;border-top:1px solid var(--line)}
+  .kicker{font-size:13px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--accent)}
+  h2{font-size:clamp(28px,4vw,38px);margin:8px 0 12px;letter-spacing:-.5px}
+  .sub{color:var(--muted);max-width:700px;margin-bottom:36px}
+
+  .projects{display:grid;gap:24px}
+  .project{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:32px;position:relative;overflow:hidden}
+  .project::before{content:"";position:absolute;inset:0 0 auto 0;height:3px;background:linear-gradient(90deg,var(--accent),var(--accent2))}
+  .project header{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;align-items:baseline}
+  .project h3{font-size:24px}
+  .tag{font-size:12px;color:var(--muted);border:1px solid var(--line);padding:4px 10px;border-radius:999px}
+  .project p.desc{color:var(--muted);margin:10px 0 18px;max-width:820px}
+  .chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px}
+  .chip{font-size:12.5px;padding:5px 11px;border-radius:8px;background:rgba(56,189,248,.08);color:#bae6fd;border:1px solid rgba(56,189,248,.2)}
+  .flow{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:6px 0 24px;font-size:13px}
+  .flow .n{background:var(--bg2);border:1px solid var(--line);padding:8px 12px;border-radius:10px}
+  .flow .a{color:var(--accent)}
+  .grid2{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+  @media(max-width:760px){.grid2{grid-template-columns:1fr}}
+  .box{background:var(--bg2);border:1px solid var(--line);border-radius:14px;padding:20px}
+  .box h4{font-size:14px;letter-spacing:1px;text-transform:uppercase;color:var(--accent2);margin-bottom:10px}
+  .box ul{list-style:none;display:grid;gap:9px;font-size:14.5px}
+  .box li{padding-left:18px;position:relative}
+  .box li::before{content:"";position:absolute;left:0;top:.62em;width:7px;height:7px;border-radius:2px;background:var(--accent)}
+  .more{margin-top:18px;font-size:14px}
+
+  .skills{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+  @media(max-width:860px){.skills{grid-template-columns:1fr 1fr}}
+  @media(max-width:560px){.skills{grid-template-columns:1fr}}
+  .skill{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:22px}
+  .skill h3{font-size:16px;margin-bottom:12px}
+  .skill .chips{margin:0}
+
+  .timeline{position:relative;display:grid;gap:22px;padding-left:28px}
+  .timeline::before{content:"";position:absolute;left:7px;top:6px;bottom:6px;width:2px;background:var(--line)}
+  .job{position:relative;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:22px 24px}
+  .job::before{content:"";position:absolute;left:-27px;top:26px;width:14px;height:14px;border-radius:50%;background:var(--bg);border:3px solid var(--accent)}
+  .job .top{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px}
+  .job h3{font-size:18px}
+  .job .when{font-size:13px;color:var(--muted)}
+  .job .org{color:var(--accent);font-size:14.5px;margin-bottom:8px}
+  .job ul{margin-left:18px;color:var(--muted);font-size:14.5px;display:grid;gap:4px}
+
+  .principles{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px}
+  .pr{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:22px}
+  .pr b{display:block;margin-bottom:6px}
+  .pr span{color:var(--muted);font-size:14.5px}
+
+  .certs{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px}
+  .cert{display:flex;gap:16px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:20px}
+  .cert .ic{flex:none;width:46px;height:46px;border-radius:12px;display:grid;place-items:center;font-weight:800;background:linear-gradient(135deg,#0ea5e9,#8b5cf6)}
+  .cert small{color:var(--muted);display:block}
+
+  .contact{text-align:center;background:radial-gradient(700px 300px at 50% 0%,rgba(56,189,248,.12),transparent 70%)}
+  .contact .cta{justify-content:center}
+  footer{padding:28px 0;text-align:center;color:var(--muted);font-size:13px;border-top:1px solid var(--line)}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a class="logo" href="#">JB<span>.</span></a>
+    <ul>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#certifications">Certifications</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="wrap">
+    <span class="badge"><i></i> Open to remote roles · Bogotá, Colombia (UTC-5)</span>
+    <h1>Jorge Barragán<br><span class="grad">Senior Full Stack Developer</span></h1>
+    <p class="lead">Systems Engineer with 8+ years building enterprise applications. I design microservices with hexagonal
+      architecture on Google Cloud, lead code reviews and releases, and treat application security as part of the
+      everyday workflow.</p>
+    <div class="cta">
+      <a class="btn primary" href="https://www.linkedin.com/in/jorgebarraganbarreto/" target="_blank" rel="noopener">Connect on LinkedIn</a>
+      <a class="btn" href="#projects">View case studies</a>
+      <a class="btn" href="https://github.com/jorgebarragan020" target="_blank" rel="noopener">GitHub</a>
+    </div>
+    <div class="stats">
+      <div class="stat"><b>8+</b><span>years building software</span></div>
+      <div class="stat"><b>18</b><span>microservices on GKE in my current platform</span></div>
+      <div class="stat"><b>12+</b><span>external integrations</span></div>
+      <div class="stat"><b>4</b><span>environments per release: DEV → QA → UAT → PROD</span></div>
+    </div>
+  </div>
+</header>
+
+<section id="projects">
+  <div class="wrap">
+    <div class="kicker">Case studies</div>
+    <h2>Selected work</h2>
+    <p class="sub">The problem, the architecture and the decisions behind each system. Client source code is private,
+      so these pages describe the design without confidential details.</p>
+
+    <div class="projects">
+
+      <article class="project">
+        <header><h3>Docum (SGDEA)</h3><span class="tag">LinkTIC · 2026 – present</span></header>
+        <p class="desc">Enterprise document and records management for a large insurance company: correspondence,
+          citizen requests, legal actions, occupational medicine, case files and electronic invoicing.</p>
+        <div class="chips">
+          <span class="chip">Java 17+</span><span class="chip">Spring Boot 3</span><span class="chip">Vue 3</span>
+          <span class="chip">TypeScript</span><span class="chip">GKE</span><span class="chip">PostgreSQL</span>
+          <span class="chip">Redis · Caffeine</span><span class="chip">Resilience4j</span><span class="chip">Bucket4j</span>
+          <span class="chip">ArchUnit</span><span class="chip">Testcontainers</span>
+        </div>
+        <div class="flow">
+          <span class="n">Vue 3 web app</span><span class="a">→</span>
+          <span class="n">Spring Security · JWT / OAuth2</span><span class="a">→</span>
+          <span class="n">Modular monolith + 18 microservices</span><span class="a">→</span>
+          <span class="n">PostgreSQL · Redis · 12+ integrations</span>
+        </div>
+        <div class="grid2">
+          <div class="box"><h4>Decisions I drove</h4><ul>
+            <li>Cloud Scheduler instead of <code>@Scheduled</code>, so each job runs exactly once across replicas.</li>
+            <li>ArchUnit rules that fail the build when caching does not follow the agreed design.</li>
+            <li>Audit log module with filters and server-side export to PDF, XLSX and ODS.</li>
+          </ul></div>
+          <div class="box"><h4>Security &amp; leadership</h4><ul>
+            <li>Authorization matrix by role and endpoint, validated by automated tests.</li>
+            <li>Allowlist CORS across 13 microservices, CSP, security headers, CVE remediation.</li>
+            <li>PR approver for 6 microservices and QA deployment approver in a team of 10–14.</li>
+          </ul></div>
+        </div>
+        <p class="more"><a href="https://github.com/jorgebarragan020/portfolio/blob/main/case-studies/docum-sgdea.md">Read the full case study →</a></p>
+      </article>
+
+      <article class="project">
+        <header><h3>ACTIA</h3><span class="tag">Desktop app · macOS &amp; Windows</span></header>
+        <p class="desc">Turns a meeting recording (Teams, Meet or any audio/video file) into the organization's formal
+          minutes, filled in on its own Word template. Not a transcriber: the output is the finished document.</p>
+        <div class="chips">
+          <span class="chip">Electron</span><span class="chip">React</span><span class="chip">TypeScript</span>
+          <span class="chip">Python</span><span class="chip">whisper.cpp</span><span class="chip">FFmpeg</span>
+          <span class="chip">Ollama</span><span class="chip">Playwright</span><span class="chip">axe-core</span>
+        </div>
+        <div class="flow">
+          <span class="n">Recording</span><span class="a">→</span><span class="n">FFmpeg</span><span class="a">→</span>
+          <span class="n">whisper.cpp (local)</span><span class="a">→</span><span class="n">Map-reduce analysis</span>
+          <span class="a">→</span><span class="n">Minutes .docx</span>
+        </div>
+        <div class="grid2">
+          <div class="box"><h4>Key decisions</h4><ul>
+            <li>Privacy by design: audio and transcript are always processed on the user's machine.</li>
+            <li>The template is filled, never rebuilt, so the original formatting is preserved.</li>
+            <li>Each cell is checked against its label before writing; a changed template stops the process.</li>
+          </ul></div>
+          <div class="box"><h4>Quality &amp; delivery</h4><ul>
+            <li>92 automated backend tests, ruff and mypy.</li>
+            <li>End-to-end tests of the packaged app with Playwright, visual diffs and accessibility checks.</li>
+            <li>Zero-install: FFmpeg and whisper.cpp compiled and shipped inside the app.</li>
+          </ul></div>
+        </div>
+        <p class="more"><a href="https://github.com/jorgebarragan020/portfolio/blob/main/case-studies/actia.md">Read the full case study →</a> · <a href="https://github.com/jorgebarragan020/actia-releases">Releases</a></p>
+      </article>
+
+      <article class="project">
+        <header><h3>InvitaPro</h3><span class="tag">Desktop app + web backend</span></header>
+        <p class="desc">Organizes event invitations over WhatsApp from an Excel guest list: personalized messages,
+          RSVP tracking, statistics, a PDF report and an optional event page where guests confirm attendance.</p>
+        <div class="chips">
+          <span class="chip">Python</span><span class="chip">Tkinter</span><span class="chip">openpyxl</span>
+          <span class="chip">Cloudflare Workers</span><span class="chip">D1</span><span class="chip">KV</span>
+          <span class="chip">GitHub Actions</span><span class="chip">PyInstaller</span>
+        </div>
+        <div class="flow">
+          <span class="n">Excel guest list</span><span class="a">→</span><span class="n">Core logic (no UI)</span>
+          <span class="a">→</span><span class="n">Desktop UI</span><span class="a">⇄</span><span class="n">Event page on Workers</span>
+        </div>
+        <div class="grid2">
+          <div class="box"><h4>Key decisions</h4><ul>
+            <li>Human in the loop: the user always presses Send, avoiding spam and account bans.</li>
+            <li>Core logic separated from the UI and fully unit-tested; OS-specific code isolated.</li>
+          </ul></div>
+          <div class="box"><h4>Delivery</h4><ul>
+            <li>CI on every change and installers built on demand with GitHub Actions.</li>
+            <li>Fictitious test data generator, so no real phone numbers are used in development.</li>
+          </ul></div>
+        </div>
+        <p class="more"><a href="https://github.com/jorgebarragan020/portfolio/blob/main/case-studies/invitapro.md">Read the full case study →</a></p>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<section id="skills">
+  <div class="wrap">
+    <div class="kicker">Toolbox</div>
+    <h2>Skills</h2>
+    <p class="sub">What I use day to day to design, build, secure and ship software.</p>
+    <div class="skills">
+      <div class="skill"><h3>Backend</h3><div class="chips"><span class="chip">Java</span><span class="chip">Spring Boot</span><span class="chip">Spring Security</span><span class="chip">JPA / Hibernate</span><span class="chip">PHP · Laravel</span><span class="chip">Python</span></div></div>
+      <div class="skill"><h3>Frontend</h3><div class="chips"><span class="chip">Vue 3</span><span class="chip">TypeScript</span><span class="chip">Pinia</span><span class="chip">Quasar</span><span class="chip">PrimeVue</span><span class="chip">React</span></div></div>
+      <div class="skill"><h3>Architecture</h3><div class="chips"><span class="chip">Microservices</span><span class="chip">Hexagonal</span><span class="chip">DDD</span><span class="chip">Resilience4j</span><span class="chip">Bucket4j</span><span class="chip">ShedLock</span></div></div>
+      <div class="skill"><h3>Cloud &amp; DevOps</h3><div class="chips"><span class="chip">Google Cloud · GKE</span><span class="chip">AWS</span><span class="chip">Docker</span><span class="chip">Kubernetes</span><span class="chip">Azure DevOps</span><span class="chip">GitHub Actions</span></div></div>
+      <div class="skill"><h3>Data</h3><div class="chips"><span class="chip">PostgreSQL</span><span class="chip">SQL Server</span><span class="chip">MongoDB</span><span class="chip">Redis</span></div></div>
+      <div class="skill"><h3>Quality &amp; Security</h3><div class="chips"><span class="chip">JUnit</span><span class="chip">Testcontainers</span><span class="chip">ArchUnit</span><span class="chip">Vitest</span><span class="chip">Playwright</span><span class="chip">OWASP · CSP · CORS</span></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="experience">
+  <div class="wrap">
+    <div class="kicker">Career</div>
+    <h2>Experience</h2>
+    <p class="sub">From web applications and SQL tuning to technical leadership on a cloud-native platform.</p>
+    <div class="timeline">
+      <div class="job">
+        <div class="top"><h3>Senior Full Stack Developer</h3><span class="when">Feb 2026 – present</span></div>
+        <div class="org">LinkTIC · Docum (SGDEA)</div>
+        <ul>
+          <li>PR approver for 6 microservices and QA deployment approver; release promotion across four environments.</li>
+          <li>Hexagonal microservices with Redis/Caffeine caching, circuit breakers and rate limiting on GKE.</li>
+          <li>Application-security remediation: access control, CORS, CSP, security headers and dependency CVEs.</li>
+        </ul>
+      </div>
+      <div class="job">
+        <div class="top"><h3>Software Developer</h3><span class="when">Apr 2025 – Dec 2025</span></div>
+        <div class="org">Aló Credit Colombia</div>
+        <ul>
+          <li>Co-developed a core financial platform for portfolio, risk, legal and commercial operations.</li>
+          <li>Backend services in PHP/Laravel, electronic signature, real-time reporting and CI/CD on AWS.</li>
+        </ul>
+      </div>
+      <div class="job">
+        <div class="top"><h3>Software Engineer</h3><span class="when">May 2018 – Mar 2025</span></div>
+        <div class="org">F1 TOP POINT</div>
+        <ul>
+          <li>Web applications and REST APIs with PHP, Laravel, Java and JavaScript.</li>
+          <li>Up to 30% faster queries on PostgreSQL and SQL Server through refactoring and stored procedures.</li>
+          <li>Backend protections against SQL injection, XSS and CSRF.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="principles">
+  <div class="wrap">
+    <div class="kicker">How I work</div>
+    <h2>Engineering principles</h2>
+    <p class="sub">The habits behind every system above.</p>
+    <div class="principles">
+      <div class="pr"><b>Architecture you can verify</b><span>Design rules enforced by tests in CI, not only in code review.</span></div>
+      <div class="pr"><b>Exactly-once in distributed systems</b><span>Scheduled work runs from an external scheduler or behind a distributed lock.</span></div>
+      <div class="pr"><b>Secure by default</b><span>Allowlists, CSP, a tested authorization matrix and CVE fixes in every release.</span></div>
+      <div class="pr"><b>Small, traceable releases</b><span>Promotion branches, per-PR changelogs and approvals from DEV to PROD.</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="certifications">
+  <div class="wrap">
+    <div class="kicker">Credentials</div>
+    <h2>Education &amp; certifications</h2>
+    <p class="sub">Formal education and verified training.</p>
+    <div class="certs">
+      <div class="cert"><div class="ic">LF</div><div><b>Developing Secure Software (LFD121)</b><small>The Linux Foundation · OpenSSF · Aug 2026 · ID LF-ss4fvnl4tx</small></div></div>
+      <div class="cert"><div class="ic">EN</div><div><b>EF SET English Certificate</b><small>EF Standard English Test</small></div></div>
+      <div class="cert"><div class="ic">BE</div><div><b>B.Eng. in Systems Engineering</b><small>ITFIP · 2013 – 2017</small></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <div class="wrap">
+    <div class="kicker">Contact</div>
+    <h2>Let's build something solid</h2>
+    <p class="sub" style="margin:0 auto 8px">Open to remote Senior Full Stack, Senior Backend (Java) and Tech Lead roles.</p>
+    <div class="cta">
+      <a class="btn primary" href="https://www.linkedin.com/in/jorgebarraganbarreto/" target="_blank" rel="noopener">Message me on LinkedIn</a>
+      <a class="btn" href="https://github.com/jorgebarragan020" target="_blank" rel="noopener">GitHub</a>
+    </div>
+  </div>
+</section>
+
+<footer>© 2026 Jorge Andrés Barragán Barreto · Built with plain HTML &amp; CSS · Hosted on GitHub Pages</footer>
+</body>
+</html>

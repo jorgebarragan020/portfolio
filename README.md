@@ -2,6 +2,8 @@
 
 Senior Full Stack Developer · Technical Leadership · Java · Spring Boot · Vue · TypeScript · Google Cloud
 
+🌐 **Live site: https://jorgebarragan020.github.io/portfolio/**
+
 This repository collects **case studies** of systems I have built or helped build: the problem, the architecture,
 the key decisions and the results. Client source code is private and is not published here; diagrams and
 descriptions are simplified and contain no confidential data.
